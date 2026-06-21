@@ -53,6 +53,19 @@ require_once __DIR__ . '/../../frontend/templates/header.php';
 </h4>
 <p class="text-muted mb-4">Selamat datang, <strong><?= e($_SESSION['nama_lengkap'] ?? $_SESSION['username']) ?></strong>!</p>
 
+<!-- Telegram Notification Banner -->
+<div class="alert alert-info mb-4 d-flex align-items-center" style="background: linear-gradient(135deg, #0088CC 0%, #0077B3 100%); border: 1px solid rgba(255,255,255,0.2); color: white;">
+    <i class="bi bi-telegram me-3" style="font-size: 1.5rem;"></i>
+    <div class="flex-grow-1">
+        <strong>Jangan lewatkan informasi jadwal tes terbaru!</strong>
+        <br>
+        <small>Ikuti channel Telegram kami untuk notifikasi jadwal tes TOEFL baru dan pengumuman penting lainnya.</small>
+    </div>
+    <a href="https://web.telegram.org/k/#@toefl_utm_notif" target="_blank" class="btn btn-sm btn-light ms-3">
+        <i class="bi bi-telegram me-1"></i>Ikuti Telegram
+    </a>
+</div>
+
 <!-- Stat Cards -->
 <div class="row g-3 mb-4">
     <div class="col-md-3 col-6">

@@ -28,6 +28,19 @@ require_once __DIR__ . '/../../frontend/templates/header.php';
 </h4>
 <p class="text-muted mb-4">Pilih jadwal tes yang tersedia dan lakukan pendaftaran.</p>
 
+<!-- Telegram Notification Banner -->
+<div class="alert alert-info mb-4 d-flex align-items-center" style="background: linear-gradient(135deg, #0088CC 0%, #0077B3 100%); border: 1px solid rgba(255,255,255,0.2); color: white;">
+    <i class="bi bi-telegram me-3" style="font-size: 1.5rem;"></i>
+    <div class="flex-grow-1">
+        <strong>Jadwal tes TOEFL baru selalu ditambahkan!</strong>
+        <br>
+        <small>Ikuti channel Telegram kami untuk notifikasi jadwal tes terbaru tanpa harus membuka web ini.</small>
+    </div>
+    <a href="https://web.telegram.org/k/#@toefl_utm_notif" target="_blank" class="btn btn-sm btn-light ms-3">
+        <i class="bi bi-telegram me-1"></i>Ikuti Telegram
+    </a>
+</div>
+
 <?php if (empty($jadwalList)): ?>
 <div class="content-card">
     <div class="card-body">

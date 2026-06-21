@@ -207,6 +207,12 @@ require_once __DIR__ . '/../../frontend/templates/header.php';
             <hr class="my-4">
             <h6 class="fw-700 mb-3"><i class="bi bi-upload me-1"></i> Bukti Pembayaran</h6>
             
+            <!-- QR Code QRIS -->
+            <div class="mb-4 text-center">
+                <p class="fw-600 mb-2">Silakan lakukan pembayaran melalui QRIS di bawah ini:</p>
+                <img src="<?= BASE_URL ?>/backend/QR/WhatsApp Image 2026-06-www14 at 17.28.02.jpeg" alt="QRIS Code" style="max-width: 300px; height: auto;" class="img-fluid border rounded">
+            </div>
+
             <div class="mb-3">
                 <label class="form-label fw-600">Upload Bukti Pembayaran</label>
                 <input type="file" class="form-control" name="bukti_file" id="bukti_file" accept=".jpg,.jpeg,.png,.pdf">

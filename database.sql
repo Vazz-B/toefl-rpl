@@ -139,7 +139,27 @@ INSERT INTO users (username, email, password, nama_lengkap, nim, prodi, no_hp, r
 ('dien', 'dien@student.trunojoyo.ac.id', 'password', 'Dien Latif Asyari', '240411100038', 'Teknik Informatika', '081234567891', 'mahasiswa'),
 ('badruz', 'badruz@student.trunojoyo.ac.id', 'password', 'Badruz Zaman Ash Sholih', '240411100140', 'Teknik Informatika', '081234567892', 'mahasiswa'),
 ('denisa', 'denisa@student.trunojoyo.ac.id', 'password', 'Denisa Triana Putri', '240411100175', 'Teknik Informatika', '081234567893', 'mahasiswa'),
-('nabiilah', 'nabiilah@student.trunojoyo.ac.id', 'password', 'Nabiilah Rizqi Amalia', '230411100092', 'Teknik Informatika', '081234567894', 'mahasiswa');
+('nabiilah', 'nabiilah@student.trunojoyo.ac.id', 'password', 'Nabiilah Rizqi Amalia', '230411100092', 'Teknik Informatika', '081234567894', 'mahasiswa'),
+('ahmad', 'ahmad@student.trunojoyo.ac.id', 'password', 'Ahmad Fauzi Rahman', '240411100045', 'Teknik Informatika', '081345678901', 'mahasiswa'),
+('siti', 'siti@student.trunojoyo.ac.id', 'password', 'Siti Nurhaliza Putri', '240411100112', 'Teknik Informatika', '081345678902', 'mahasiswa'),
+('rafi', 'rafi@student.trunojoyo.ac.id', 'password', 'Rafi Aditya Pratama', '240411100067', 'Teknik Informatika', '081345678903', 'mahasiswa'),
+('maya', 'maya@student.trunojoyo.ac.id', 'password', 'Maya Anggraini Dewi', '230411100155', 'Teknik Informatika', '081345678904', 'mahasiswa'),
+('farhan', 'farhan@student.trunojoyo.ac.id', 'password', 'Farhan Maulana Akbar', '240411100089', 'Teknik Informatika', '081345678905', 'mahasiswa'),
+('lina', 'lina@student.trunojoyo.ac.id', 'password', 'Lina Marlina Sari', '230211100034', 'Sistem Informasi', '081456789012', 'mahasiswa'),
+('budi', 'budi@student.trunojoyo.ac.id', 'password', 'Budi Santoso Wijaya', '240211100078', 'Sistem Informasi', '081456789013', 'mahasiswa'),
+('anisa', 'anisa@student.trunojoyo.ac.id', 'password', 'Anisa Rahma Wati', '240211100123', 'Sistem Informasi', '081456789014', 'mahasiswa'),
+('rizky', 'rizky@student.trunojoyo.ac.id', 'password', 'Rizky Maulana Putra', '230211100056', 'Sistem Informasi', '081456789015', 'mahasiswa'),
+('dewi', 'dewi@student.trunojoyo.ac.id', 'password', 'Dewi Safitri Handayani', '240211100145', 'Sistem Informasi', '081456789016', 'mahasiswa'),
+('irfan', 'irfan@student.trunojoyo.ac.id', 'password', 'Irfan Hakim Nugroho', '240311100021', 'Teknik Elektro', '081567890123', 'mahasiswa'),
+('putri', 'putri@student.trunojoyo.ac.id', 'password', 'Putri Ayu Lestari', '230311100098', 'Teknik Elektro', '081567890124', 'mahasiswa'),
+('yoga', 'yoga@student.trunojoyo.ac.id', 'password', 'Yoga Dwi Saputra', '240311100063', 'Teknik Elektro', '081567890125', 'mahasiswa'),
+('nadia', 'nadia@student.trunojoyo.ac.id', 'password', 'Nadia Permata Sari', '240311100107', 'Teknik Elektro', '081567890126', 'mahasiswa'),
+('hendra', 'hendra@student.trunojoyo.ac.id', 'password', 'Hendra Kusuma Wardana', '230311100044', 'Teknik Elektro', '081567890127', 'mahasiswa'),
+('rina', 'rina@student.trunojoyo.ac.id', 'password', 'Rina Oktavia Ningrum', '240511100032', 'Teknik Industri', '081678901234', 'mahasiswa'),
+('dimas', 'dimas@student.trunojoyo.ac.id', 'password', 'Dimas Adi Nugraha', '240511100076', 'Teknik Industri', '081678901235', 'mahasiswa'),
+('fitri', 'fitri@student.trunojoyo.ac.id', 'password', 'Fitri Amelia Zahra', '230511100089', 'Teknik Industri', '081678901236', 'mahasiswa'),
+('eko', 'eko@student.trunojoyo.ac.id', 'password', 'Eko Prasetyo Utomo', '240511100114', 'Teknik Industri', '081678901237', 'mahasiswa'),
+('wulan', 'wulan@student.trunojoyo.ac.id', 'password', 'Wulan Dari Rahayu', '230511100058', 'Teknik Industri', '081678901238', 'mahasiswa');
 
 -- ============================================================
 -- DATA DUMMY: Jadwal Tes TOEFL

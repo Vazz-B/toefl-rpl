@@ -95,6 +95,30 @@ require_once __DIR__ . '/frontend/templates/header.php';
     </div>
 </section>
 
+<!-- ============ TELEGRAM NOTIFICATION ============ -->
+<section class="telegram-notification-section">
+    <div class="container">
+        <div class="telegram-notification-card">
+            <div class="row align-items-center">
+                <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                    <div class="telegram-icon-large">
+                        <i class="bi bi-telegram"></i>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h5 class="fw-700 mb-2"><i class="bi bi-bell-fill me-2"></i>Dapatkan Notifikasi Jadwal Tes</h5>
+                    <p class="mb-0">Ikuti channel Telegram kami untuk mendapatkan notifikasi terbaru tentang jadwal tes TOEFL baru, pengumuman penting, dan informasi lainnya secara real-time.</p>
+                </div>
+                <div class="col-lg-3 text-center">
+                    <a href="https://web.telegram.org/k/#@toefl_utm_notif" target="_blank" class="btn btn-telegram-primary">
+                        <i class="bi bi-telegram me-2"></i>Ikuti Channel Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- ============ STATISTICS ============ -->
 <section class="stats-section">
     <div class="container">

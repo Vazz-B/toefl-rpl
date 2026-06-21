@@ -43,6 +43,28 @@ require_once __DIR__ . '/frontend/templates/header.php';
             <p class="section-subtitle section-subtitle-center">Pilih jadwal tes yang sesuai dengan jadwal kuliah Anda. Kuota terbatas, segera daftar!</p>
         </div>
 
+        <!-- Telegram Notification Banner -->
+        <div class="telegram-notification-section mb-5">
+            <div class="telegram-notification-card">
+                <div class="row align-items-center">
+                    <div class="col-lg-2 text-center mb-3 mb-lg-0">
+                        <div class="telegram-icon-large">
+                            <i class="bi bi-telegram"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <h5 class="fw-700 mb-2" style="color: white;"><i class="bi bi-bell-fill me-2"></i>Dapatkan Notifikasi Jadwal Terbaru</h5>
+                        <p class="mb-0" style="color: rgba(255,255,255,0.9);">Ikuti channel Telegram kami untuk mendapatkan notifikasi tentang jadwal tes TOEFL baru dan pengumuman penting lainnya secara real-time.</p>
+                    </div>
+                    <div class="col-lg-3 text-center">
+                        <a href="https://web.telegram.org/k/#@toefl_utm_notif" target="_blank" class="btn btn-telegram-primary">
+                            <i class="bi bi-telegram me-2"></i>Ikuti Channel Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <?php if (empty($grouped)): ?>
         <div class="text-center py-5">
             <i class="bi bi-calendar-x" style="font-size: 4rem; color: var(--gray-300);"></i>
