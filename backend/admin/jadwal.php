@@ -195,7 +195,7 @@ require_once __DIR__ . '/../../frontend/templates/header.php';
                     <div class="row g-3">
                         <div class="col-md-4">
                             <label class="form-label fw-600">Tanggal <span class="text-danger">*</span></label>
-                            <input type="date" class="form-control" name="tanggal" id="fTanggal" required>
+                            <input type="date" class="form-control" name="tanggal" id="fTanggal" min="<?= date('Y-m-d') ?>" required>
                         </div>
                         <div class="col-md-4">
                             <label class="form-label fw-600">Waktu Mulai <span class="text-danger">*</span></label>
